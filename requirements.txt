@@ -1,0 +1,4 @@
+# Local producer and AWS client dependencies; verify against your installed environment.
+kafka-python
+boto3
+# PySpark 3.5.3 and Apache Airflow 3.1.7 run in their respective containers.
