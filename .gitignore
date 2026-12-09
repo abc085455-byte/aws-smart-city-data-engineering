@@ -1,0 +1,37 @@
+# AWS credentials and secrets
+.aws/
+.env
+.env.*
+!.env.example
+*credentials*.json
+credentials
+*.pem
+*.key
+secrets/
+
+# Spark runtime files
+checkpoints/
+spark-warehouse/
+metastore_db/
+.ivy2/
+*.crc
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Airflow runtime files
+logs/
+airflow.db
+airflow.cfg
+
+# Temporary files
+*.log
+*.tmp
